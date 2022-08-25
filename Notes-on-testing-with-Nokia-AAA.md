@@ -10,3 +10,22 @@ to simply
 ```
 -verbosegc -XX:+PrintGCDetails -gclog 
 ```
+
+Our license of Nokia AAA 20 does not support diameter tool
+
+## Nokia AAA 18 installation
+
+Install OpenJDK 8
+
+```
+sudo apt-get install openjdk-8-jdk
+```
+
+Check that the java 8 alternative appears as available, and enable it
+
+```
+sudo update-alternatives --display java
+sudo update-alternatives --set java /usr/lib/jvm/java-8-openjdk-amd64/jre/bin/java
+```
+
+
